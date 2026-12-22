@@ -23,8 +23,11 @@ SQL_CLASSIFICACAO = (RAIZ / "sql" / "classificacao.sql").read_text(encoding="utf
 CLUBES = json.loads((RAIZ / "clubes.json").read_text(encoding="utf-8"))
 COR_PADRAO = "#7d847f"
 
+# Versão fixa da base (temporadas 2003 a 2026), para o resultado ser sempre o mesmo.
+# Para incluir uma temporada nova, troque o código do commit e atualize os testes.
+VERSAO_BASE = "04bee11699d6ae9d002bae16f0d7dfccb0786f4a"
 URL_PARTIDAS = (
-    "https://raw.githubusercontent.com/adaoduque/Brasileirao_Dataset/master/campeonato-brasileiro-full.csv"
+    f"https://raw.githubusercontent.com/adaoduque/Brasileirao_Dataset/{VERSAO_BASE}/campeonato-brasileiro-full.csv"
 )
 
 

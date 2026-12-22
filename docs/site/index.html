@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quem somou mais pontos no Brasileirão desde 2003?</title>
+  <meta name="description" content="Uma linha do tempo com 24 temporadas, 47 clubes e 9.545 jogos do Brasileirão de pontos corridos.">
+  <meta property="og:title" content="Quem somou mais pontos no Brasileirão desde 2003?">
+  <meta property="og:description" content="24 temporadas do Brasileirão em uma linha do tempo.">
+  <meta name="theme-color" content="#0b0d0c">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main id="area" tabindex="0" aria-label="Linha do tempo. Use as setas para mudar de ano.">
+    <div id="faixa">
+      <header id="inicio">
+        <h1>Quem somou mais pontos no Brasileirão desde 2003?</h1>
+        <p class="introducao">Em 2003, o campeonato passou a ser por pontos corridos: todos jogam contra todos, e quem soma mais pontos é campeão. Aqui, os pontos de todas as temporadas foram somados para descobrir quem foi mais longe.</p>
+        <ul class="como-ler">
+          <li><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 18C14 18 18 5 32 5" stroke="#f3232f" stroke-width="4"/></svg>Cada linha é um clube. Se ela sobe, o clube ganhou posições na soma.</li>
+          <li><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M8 11h.01" stroke="#f3f1ea" stroke-width="10"/><path d="M19 11h13" stroke="#9a9f98" stroke-width="3"/></svg>Na ponta da linha estão o nome e o total de pontos. Só os 10 primeiros aparecem.</li>
+          <li><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M3 11h26M22 4l7 7-7 7" stroke="#f3f1ea" stroke-width="3"/></svg>Role a página, arraste para o lado, use as setas ou clique em um ano no menu.</li>
+        </ul>
+        <button id="comecar" type="button">Começar em 2003</button>
+      </header>
+
+      <section id="linha-do-tempo" aria-label="Temporadas"></section>
+
+      <section id="time" aria-labelledby="titulo-time">
+        <div class="conteudo">
+          <h2 id="titulo-time">E o seu time?</h2>
+          <select id="clube" aria-label="Escolha o clube"></select>
+          <p id="resumo-time" aria-live="polite"></p>
+          <div id="grafico-time" role="img" aria-label="Colocação do clube em cada temporada"></div>
+          <footer>
+            <p>Colocação em cada temporada; o traço indica ano fora da Série A. Pontos conquistados em campo, sem as punições da Justiça Desportiva, por isso alguma posição pode diferir da tabela oficial. Rodadas contadas pelo número, mesmo com jogos adiados. Eram 46 jogos por clube em 2003 e 2004, 42 em 2005 e 38 desde 2006.</p>
+            <p>Dados: <a href="https://github.com/adaoduque/Brasileirao_Dataset">Brasileirao_Dataset</a> (CC BY 4.0). Feito por Enzo Age: <a href="https://github.com/enzoage16/brasileirao-em-scroll">código</a> e <a href="https://enzoage16.github.io/dashboard-brasileirao/">análise do fator casa</a>.</p>
+          </footer>
+        </div>
+        <table id="tabela" class="so-leitor">
+          <caption>Os 10 clubes com mais pontos somados de 2003 a 2026</caption>
+          <thead><tr><th scope="col">Posição</th><th scope="col">Clube</th><th scope="col">Pontos</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <div id="painel">
+    <div class="ano"><small>Temporada</small><b></b></div>
+    <div class="campeao"><small>Campeão do ano</small><b></b></div>
+    <div class="lider"><small>Líder na soma desde 2003</small><b></b></div>
+  </div>
+  <div id="posicoes" aria-hidden="true"><em>Posição na soma</em></div>
+  <nav id="menu" aria-label="Anos"></nav>
+  <p id="erro" role="alert" hidden>Não foi possível carregar os dados. Recarregue a página.</p>
+  <noscript><p id="erro">Esta página precisa de JavaScript para mostrar a linha do tempo.</p></noscript>
+</body>
+</html>
