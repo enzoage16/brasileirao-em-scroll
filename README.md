@@ -56,8 +56,16 @@ npm run test:navegador    # abre o site no Edge ou Chrome e confere computador, 
 - "Líder da rodada" considera o número da rodada, mesmo quando um jogo foi adiado.
 - Atlético-MG e Chapecoense têm 37 jogos em 2016: a última partida não foi disputada, após o acidente aéreo da Chapecoense.
 
+## O que aprendi
+
+A primeira versão disso aqui era uma corrida de barras gigantes que descia a tela. Funcionava, mas eu olhei e não gostei: os dados ficavam grandes demais e não parecia uma história. Pedi pra virar uma linha do tempo, da esquerda pra direita, e aí fez sentido.
+
+Depois veio outro problema: quem abrisse a página sem contexto ia ficar perdido. Por isso entraram a explicação no começo, o painel com o campeão do ano e o menu embaixo. Ficou a lição de que bonito não basta, a pessoa precisa entender o que está vendo.
+
+Também vi que dado de futebol tem pegadinha. A temporada de 2020 terminou em 2021, e dois times têm um jogo a menos em 2016. E, como torcedor não perdoa número errado, os números dos textos passam por teste.
+
 ## Fonte dos dados
 
-[Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), de Adão Duque, com licença CC BY 4.0.
+[Brasileirao_Dataset](https://github.com/adaoduque/Brasileirao_Dataset), de [adaoduque](https://github.com/adaoduque), com licença CC BY 4.0.
 
 Veja também a [análise do fator casa no Brasileirão](https://github.com/enzoage16/dashboard-brasileirao), feita com a mesma base.
