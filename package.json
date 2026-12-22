@@ -1,0 +1,9 @@
+{
+  "name": "brasileirao-em-scroll",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/calculo.test.js",
+    "test:navegador": "node tests/navegador.mjs"
+  }
+}
