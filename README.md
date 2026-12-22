@@ -58,11 +58,11 @@ npm run test:navegador    # abre o site no Edge ou Chrome e confere computador, 
 
 ## O que aprendi
 
-A primeira versão disso aqui era uma corrida de barras gigantes que descia a tela. Funcionava, mas eu olhei e não gostei: os dados ficavam grandes demais e não parecia uma história. Pedi pra virar uma linha do tempo, da esquerda pra direita, e aí fez sentido.
+A primeira versão deste projeto era uma corrida de barras grandes, que descia a tela. Funcionava, mas não gostei do resultado: os dados ocupavam espaço demais e a história se perdia. Mudei para uma linha do tempo, da esquerda para a direita, e tudo ficou mais claro.
 
-Depois veio outro problema: quem abrisse a página sem contexto ia ficar perdido. Por isso entraram a explicação no começo, o painel com o campeão do ano e o menu embaixo. Ficou a lição de que bonito não basta, a pessoa precisa entender o que está vendo.
+Depois percebi que quem abrisse a página sem contexto ficaria perdido. Por isso entraram a explicação no início, o painel com o campeão do ano e o menu de temporadas. Aprendi que não basta ser bonito: a pessoa precisa entender o que está vendo.
 
-Também vi que dado de futebol tem pegadinha. A temporada de 2020 terminou em 2021, e dois times têm um jogo a menos em 2016. E, como torcedor não perdoa número errado, os números dos textos passam por teste.
+Os dados também tinham seus detalhes. A temporada de 2020 terminou em 2021, e dois clubes têm um jogo a menos em 2016. Como um número errado sobre um time chama atenção na hora, os números citados nos textos são conferidos por testes.
 
 ## Fonte dos dados
 
