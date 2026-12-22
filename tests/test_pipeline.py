@@ -103,6 +103,25 @@ def test_queda_do_botafogo_em_2023(con, d):
     assert (duelo["botafogo"][-1], duelo["palmeiras"][-1]) == (64, 70)
 
 
+def test_textos_do_site_usam_os_numeros_certos(con, d):
+    """Monta as frases a partir dos dados e confere se são as que estão no site."""
+    c = d["clubes"]
+    textos = (pipeline.RAIZ / "docs/site/js/eventos.js").read_text(encoding="utf-8")
+    milhar = lambda n: f"{n:,}".replace(",", ".")
+    l09, l23, t19 = lideres(con, 2009), lideres(con, 2023), classificacao(con, 2023, 19)
+    frases = [
+        f"{len(classificacao(con, 2003, 46))} clubes e {classificacao(con, 2003, 46)[0]['jogos']} jogos",
+        f"Os {c['Flamengo']['pontos'][16]} pontos do Flamengo",
+        f"O Palmeiras liderou {l09.count('Palmeiras')} e terminou em {c['Palmeiras']['posicao'][6]}º",
+        f"O Internacional fez {c['Internacional']['pontos'][17]}.",
+        f"{l23.count('Botafogo-RJ')} rodadas na frente, {c['Botafogo-RJ']['posicao'][20]}º lugar",
+        f"abre {t19[0]['pontos'] - t19[1]['pontos']} pontos",
+        f"{milhar(c['Flamengo']['acumulado'][23])} contra {milhar(c['Sao Paulo']['acumulado'][23])}",
+    ]
+    for frase in frases:
+        assert frase in textos
+
+
 def test_nomes_e_slugs(d):
     assert d["clubes"]["Sao Paulo"]["nome"] == "São Paulo"
     assert d["clubes"]["Sao Paulo"]["slug"] == "sao-paulo"
